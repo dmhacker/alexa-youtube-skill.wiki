@@ -45,11 +45,11 @@
                         }
                     ],
                     "samples": [
-                            "suchen nach {VideoQuery}",
-                            "finde {VideoQuery}",
-                            "spielen {VideoQuery}",
-                            "anfangen zu spielen {VideoQuery}",
-                            "anziehen {VideoQuery}"
+                        "suchen nach {VideoQuery}",
+                        "finde {VideoQuery}",
+                        "spielen {VideoQuery}",
+                        "anfangen zu spielen {VideoQuery}",
+                        "anziehen {VideoQuery}"
                     ]
                 }
             ],
