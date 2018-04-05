@@ -1,1 +1,1 @@
-For now, the new setup process is [hosted on IMGUR](https://imgur.com/a/H5R7L). The pictures/text will be moved here shortly.
+For now, the setup process is [detailed here](https://imgur.com/a/H5R7L). The guide will be moved here shortly.
