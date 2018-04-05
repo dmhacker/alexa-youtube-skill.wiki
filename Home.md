@@ -1,4 +1,4 @@
-For instructions on how to setup the skill, please visit the [[Setup Process|Setup-Process]] page.
+For instructions on how to setup the skill, please visit the [[Setup Process|Setup-Process-(current)]] page.
 
 For information about how the skill works, please visit the [[Technical Details|Technical-Details]] page.
 
