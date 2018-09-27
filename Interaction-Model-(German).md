@@ -1,4 +1,4 @@
-```
+```json
 {
     "interactionModel": {
         "languageModel": {
