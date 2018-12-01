@@ -37,7 +37,7 @@
                     "samples": []
                 },
                 {
-                    "name": "GetVideoIntent",
+                    "name": "GetVideoItalianIntent",
                     "slots": [
                         {
                             "name": "VideoQuery",
