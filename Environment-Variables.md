@@ -1,3 +1,5 @@
+These environment variables can be set in the Lambda server, once you have that running. They govern how your Alexa skill behaves in certain situations.
+
 | Environment Variable     | Default Value | Description |
 | ------------------------ |:-------------:| -----------:|
 | HEROKU_APP_URL           | https://dmhacker-youtube.herokuapp.com | The Heroku server to connect to for video downloads. |           
